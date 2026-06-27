@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Empréstimos",
+    "slug": "emprestimos",
+    "description": "Guias para comparar empréstimo pessoal, crédito com garantia, CET, prazos, parcelas e riscos antes de contratar."
+  },
+  {
+    "name": "Consignado",
+    "slug": "consignado",
+    "description": "Conteúdo sobre crédito consignado para aposentados, pensionistas, servidores e trabalhadores CLT."
+  },
+  {
+    "name": "Financiamento",
+    "slug": "financiamento",
+    "description": "Explicações sobre financiamento imobiliário, veículo, entrada, amortização, portabilidade e custo total."
+  },
+  {
+    "name": "Cartão",
+    "slug": "cartao",
+    "description": "Orientações sobre cartão de crédito, rotativo, parcelamento da fatura, limite, anuidade e uso responsável."
+  },
+  {
+    "name": "Score",
+    "slug": "score",
+    "description": "Guias sobre score de crédito, cadastro positivo, histórico financeiro e análise de risco pelas instituições."
+  },
+  {
+    "name": "Dívidas",
+    "slug": "dividas",
+    "description": "Caminhos para renegociar dívidas, organizar contas atrasadas e evitar juros abusivos."
+  },
+  {
+    "name": "Educação financeira",
+    "slug": "educacao-financeira",
+    "description": "Conceitos essenciais para planejar orçamento, comparar taxas e tomar decisões financeiras com autonomia."
+  },
+  {
+    "name": "Direitos do consumidor",
+    "slug": "direitos-do-consumidor",
+    "description": "Informações sobre transparência, contratos, cobrança, portabilidade e direitos em serviços financeiros."
+  }
+]

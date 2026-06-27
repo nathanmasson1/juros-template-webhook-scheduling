@@ -1,0 +1,26 @@
+{
+    "seo": {
+        "enabled": true,
+        "orgName": "Juros mais baixos no Brasil",
+        "orgLogo": "/images/logo-juros-mais-baixos.svg"
+    },
+    "emailList": {
+        "enabled": true,
+        "popup": {
+            "enabled": false,
+            "headline": "Inscreva-se na newsletter do Juros mais baixos no Brasil",
+            "subheadline": "Receba guias sobre juros, crédito, score, dívidas e educação financeira no seu e-mail."
+        },
+        "inline": {
+            "enabled": false,
+            "subheadline": "Receba conteúdos sobre crédito e educação financeira direto no seu e-mail."
+        }
+    },
+    "ai": {
+        "provider": "openai",
+        "apiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": "",
+        "pexelsApiKey": ""
+    }
+}

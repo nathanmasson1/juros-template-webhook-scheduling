@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostsGrid from '../components/PostsGrid.astro';
+import About from '../components/About.astro';
+import { readData } from '../lib/readData';
+
+const home = readData('home.json');
+---
+
+<BaseLayout
+  title="Home"
+  description="Juros mais baixos no Brasil publica guias sobre juros, crédito, empréstimos, consignado, financiamento, cartão, score, dívidas e educação financeira."
+  image="/images/juros-mais-baixos-hero.jpg"
+>
+  <PostsGrid data={home.postsGrid} />
+  <About data={home.about} />
+</BaseLayout>

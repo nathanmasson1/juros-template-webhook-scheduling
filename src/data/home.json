@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "badge": "Crédito com clareza",
+    "title": "Compare juros antes de assumir uma parcela",
+    "subtitle": "Juros mais baixos no Brasil reúne guias simples sobre empréstimos, consignado, financiamento, cartão, score e renegociação para ajudar você a entender o custo total antes de contratar.",
+    "ctaPrimary": {
+      "text": "Ver guias de crédito",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar dúvida",
+      "href": "/contato"
+    },
+    "image": "/images/juros-mais-baixos-hero.jpg",
+    "stats": [
+      {
+        "number": "CET",
+        "label": "custo total explicado"
+      },
+      {
+        "number": "Juros",
+        "label": "comparação consciente"
+      },
+      {
+        "number": "Brasil",
+        "label": "linguagem acessível"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Empréstimos",
+        "title": "Como comparar taxa mensal, CET e valor final pago"
+      },
+      {
+        "tag": "Consignado",
+        "title": "O que muda na parcela descontada em folha"
+      },
+      {
+        "tag": "Dívidas",
+        "title": "Quando renegociar pode sair mais barato"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "CET",
+        "suffix": "",
+        "label": "sem confusão",
+        "detail": "entenda taxa, tarifas, seguros, impostos e valor total antes de fechar contrato"
+      },
+      {
+        "number": "Parcelas",
+        "suffix": "",
+        "label": "no orçamento",
+        "detail": "compare prazos e veja como uma parcela pequena pode aumentar o custo final"
+      },
+      {
+        "number": "Score",
+        "suffix": "",
+        "label": "com contexto",
+        "detail": "saiba o que influencia a análise de crédito e o que não melhora pontuação de verdade"
+      },
+      {
+        "number": "Dívidas",
+        "suffix": "",
+        "label": "com estratégia",
+        "detail": "organize prioridades, negocie com cuidado e evite trocar um problema por outro"
+      }
+    ],
+    "brands": [
+      "Empréstimos",
+      "Consignado",
+      "Financiamento",
+      "Cartão",
+      "Score",
+      "Dívidas",
+      "Orçamento",
+      "Direitos"
+    ]
+  },
+  "postsGrid": {
+    "label": "Guias recentes",
+    "title": "Juros, crédito e dinheiro explicados sem enrolação",
+    "subtitle": "Conteúdo claro para comparar propostas, entender contratos e tomar decisões financeiras com menos pressão.",
+    "limit": 9,
+    "ctaText": "Ver todos os guias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Juros mais baixos no Brasil",
+    "title": "Educação financeira",
+    "titleAccent": "para escolher crédito com calma",
+    "text1": "Juros mais baixos no Brasil nasceu para traduzir termos como CET, juros ao mês, portabilidade, score, garantia e renegociação em linguagem direta.",
+    "text2": "Nosso foco é ajudar o leitor brasileiro a comparar alternativas, reconhecer riscos e conversar melhor com bancos, fintechs e financeiras.",
+    "imagePrimary": "/images/juros-mais-baixos-planejamento.jpg",
+    "imageSecondary": "/images/juros-mais-baixos-hero.jpg",
+    "ctaPrimary": {
+      "text": "Conheça o projeto",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Juros explicados",
+        "description": "Mostramos a diferença entre taxa nominal, CET, parcela, prazo e custo final."
+      },
+      {
+        "number": "02",
+        "title": "Comparação responsável",
+        "description": "Guias para ler propostas com atenção e evitar decisões tomadas pela pressa."
+      },
+      {
+        "number": "03",
+        "title": "Autonomia financeira",
+        "description": "Conteúdo para organizar orçamento, negociar dívidas e entender direitos do consumidor."
+      }
+    ]
+  }
+}

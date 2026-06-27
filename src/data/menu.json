@@ -1,0 +1,34 @@
+{
+    "items": [
+        {
+            "label": "Home",
+            "href": "/",
+            "showCategories": false
+        },
+        {
+            "label": "Empréstimos",
+            "href": "/blog?cat=emprestimos",
+            "showCategories": false
+        },
+        {
+            "label": "Financiamento",
+            "href": "/blog?cat=financiamento"
+        },
+        {
+            "label": "Cartão",
+            "href": "/blog?cat=cartao"
+        },
+        {
+            "label": "Score",
+            "href": "/blog?cat=score"
+        },
+        {
+            "label": "Dívidas",
+            "href": "/blog?cat=dividas"
+        },
+        {
+            "label": "Educação financeira",
+            "href": "/blog?cat=educacao-financeira"
+        }
+    ]
+}

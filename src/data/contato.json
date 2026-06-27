@@ -1,0 +1,96 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Juros mais baixos no Brasil para sugestões de pauta, correções, dúvidas sobre crédito e parcerias editoriais.",
+    "image": "/images/juros-mais-baixos-hero.jpg"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "com o Juros mais baixos no Brasil",
+    "subtitle": "Tem uma dúvida sobre juros, empréstimo, consignado, financiamento, cartão, score ou renegociação? Envie para a redação."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@jurosmaisbaixosnobrasil.com.br",
+      "description": "Envie pauta, sugestão, correção ou proposta editorial."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 1v22\"/><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6\"/></svg>",
+      "title": "Pautas financeiras",
+      "detail": "crédito, juros e dívidas",
+      "description": "Recebemos dúvidas de leitores e sugestões para novos guias."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulário abaixo e retornaremos o mais breve possível.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestão de pauta"
+      },
+      {
+        "value": "emprestimo",
+        "label": "Empréstimo ou consignado"
+      },
+      {
+        "value": "financiamento",
+        "label": "Financiamento"
+      },
+      {
+        "value": "cartao",
+        "label": "Cartão de crédito"
+      },
+      {
+        "value": "score",
+        "label": "Score de crédito"
+      },
+      {
+        "value": "correcao",
+        "label": "Correção de informação"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Conte sua dúvida ou sugestão sobre juros, crédito, dívidas, orçamento ou direitos do consumidor...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Vocês indicam uma instituição financeira específica?",
+        "a": "Publicamos conteúdo editorial e comparativo. Quando houver parceria ou publicidade, a relação comercial deve ser identificada com clareza."
+      },
+      {
+        "q": "O site faz empréstimo?",
+        "a": "Não. O site informa e orienta. A contratação, quando existir, acontece diretamente com bancos, fintechs ou financeiras."
+      },
+      {
+        "q": "Como pedir uma correção?",
+        "a": "Informe o link da publicação, o trecho questionado e a fonte correta para contato@jurosmaisbaixosnobrasil.com.br."
+      },
+      {
+        "q": "Posso sugerir uma pauta?",
+        "a": "Sim. Envie sua dúvida com contexto, números aproximados e documentos públicos que ajudem a redação a explicar o tema."
+      }
+    ]
+  }
+}

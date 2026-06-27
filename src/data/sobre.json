@@ -1,0 +1,83 @@
+{
+  "seo": {
+    "title": "Sobre o Juros mais baixos no Brasil",
+    "description": "Conheça o Juros mais baixos no Brasil, portal brasileiro sobre juros, crédito, empréstimos, financiamento, dívidas e educação financeira.",
+    "image": "/images/juros-mais-baixos-hero.jpg"
+  },
+  "hero": {
+    "label": "Sobre",
+    "title": "Crédito e juros",
+    "titleAccent": "com explicação clara para o Brasil real",
+    "paragraphs": [
+      "Juros mais baixos no Brasil aproxima leitores de informações úteis sobre empréstimos, consignado, financiamento, cartão, score e renegociação de dívidas.",
+      "Nossa proposta é publicar conteúdo claro, responsável e verificável para quem precisa comparar opções financeiras antes de assinar qualquer contrato."
+    ],
+    "stats": [
+      {
+        "number": "100%",
+        "label": "conteúdo informativo"
+      },
+      {
+        "number": "BR",
+        "label": "olhar brasileiro"
+      },
+      {
+        "number": "Clareza",
+        "label": "decisão consciente"
+      }
+    ]
+  },
+  "mission": {
+    "label": "Nossa missão",
+    "title": "Reduzir confusão antes da contratação",
+    "subtitle": "Cada publicação nasce para ajudar o leitor a entender taxas, comparar propostas e avaliar riscos de forma prática.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Clareza",
+        "text": "Explicamos termos financeiros em português direto, com acentuação correta e exemplos próximos da rotina brasileira."
+      },
+      {
+        "number": "02",
+        "title": "Custo total",
+        "text": "Priorizamos CET, prazo, tarifas, seguros e valor final pago, não apenas a menor parcela anunciada."
+      },
+      {
+        "number": "03",
+        "title": "Responsabilidade",
+        "text": "Conteúdo financeiro não substitui análise individual, mas ajuda o leitor a fazer perguntas melhores."
+      },
+      {
+        "number": "04",
+        "title": "Transparência",
+        "text": "Sinalizamos publicidade, afiliados e relações comerciais quando existirem."
+      }
+    ]
+  },
+  "values": [
+    {
+      "title": "Informação antes da pressa",
+      "text": "Crédito pode resolver uma necessidade, mas também pode comprometer renda. Por isso explicamos riscos e alternativas."
+    },
+    {
+      "title": "Comparação honesta",
+      "text": "Taxa baixa só faz sentido quando o contrato inteiro cabe no orçamento e o custo total está claro."
+    },
+    {
+      "title": "Direitos do consumidor",
+      "text": "Tratamos portabilidade, cobrança, contratos e renegociação como parte da educação financeira."
+    }
+  ],
+  "cta": {
+    "title": "Tem uma dúvida sobre juros?",
+    "text": "Envie sugestões de pauta sobre empréstimos, consignado, financiamento, cartão, score, dívidas, orçamento ou direitos do consumidor.",
+    "ctaPrimary": {
+      "text": "Enviar dúvida",
+      "href": "/contato"
+    },
+    "ctaSecondary": {
+      "text": "Ler guias",
+      "href": "/blog"
+    }
+  }
+}
